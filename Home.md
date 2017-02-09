@@ -78,10 +78,22 @@ securitization-gitbook
 ```
 
 各階層在 talk vTaiwan 代表分類：
-父分類(Category)：法案名稱（英文名字）
-子分類(Category)：h1
-討論項目(Topic)：h2
-討論內容(Content)：h2 下內容
++ 父分類(Category)：法案名稱（英文名字）
++ 子分類(Category)：h1
++ 討論項目(Topic)：h2
++ 討論內容(Content)：h2 下內容
 
 所以一個法案底下就會有 n 個 h1 子分類，每個 h1 底下有 m 個 h2 項目與內容，在 talk vTaiwan 就會如[這樣](https://talk.vtaiwan.tw/c/securitization/talk)
 
+但因為法案名稱在讀取 `package.json` 時就會建立父分類，因此在建立一個法案的內容格式需要三階層結構如下：
+
+```
+# h1 header
+內容
+
+## h2 header
+內容
+
+## h2 header
+內容
+```
